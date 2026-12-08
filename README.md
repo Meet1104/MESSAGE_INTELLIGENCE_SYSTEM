@@ -71,53 +71,6 @@ The target column is `spam_label`.
 -   Seaborn
 -   Scikit-learn
 
-## Installation
-
-Clone the repository:
-
-``` bash
-git clone https://github.com/your-username/Message-Intelligence-System.git
-cd Message-Intelligence-System
-```
-
-Install dependencies:
-
-``` bash
-pip install pandas numpy matplotlib seaborn scikit-learn jupyter
-```
-
-## Run the Project
-
-1.  Download or clone this repository.
-2.  Place the dataset CSV in the same folder as the notebook.
-3.  Start Jupyter Notebook:
-
-``` bash
-jupyter notebook
-```
-
-4.  Open `Message_Intelligence_System_Complete_Solution.ipynb`.
-5.  Run the notebook cells from top to bottom.
-
-If the dataset filename or location differs, update the `pd.read_csv()`
-path in the notebook.
-
-## Suggested Repository Structure
-
-``` text
-Message-Intelligence-System/
-├── data/
-│   └── Message_Intelligence_Dataset_5200.csv
-├── notebooks/
-│   └── Message_Intelligence_System_Complete_Solution.ipynb
-├── screenshots/
-│   └── (add output charts and notebook screenshots)
-├── README.md
-└── requirements.txt
-```
-
-Adjust notebook file paths if you use this folder structure.
-
 ## Results & Conclusion
 
 The notebook generates evaluation metrics, classification reports,
@@ -148,7 +101,3 @@ reporting model performance.
 -   LinkedIn: [Meet
     Golakiya](https://www.linkedin.com/in/meetgolakiya1494/)
 
-------------------------------------------------------------------------
-
-*Created for learning and academic purposes as part of a Machine
-Learning classification assignment.*
